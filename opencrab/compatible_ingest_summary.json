@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-05-17T13:21:25.892885+00:00",
+  "source_package": "C:\\Logotekton\\Localdata\\12.drug_chemical_action_ontology_v2_20260517\\opencrab\\promotion_package.json",
+  "compatible_package": "C:\\Logotekton\\Localdata\\12.drug_chemical_action_ontology_v2_20260517\\opencrab\\promotion_package_opencrab_compatible.json",
+  "nodes_in_package": 3277,
+  "edges_in_package": 7056,
+  "dry_run": {
+    "node_receipts": 3277,
+    "edge_receipts": 0,
+    "error_count": 0,
+    "errors_sample": [],
+    "passed": true
+  },
+  "ingest": {
+    "node_receipts": 3277,
+    "edge_receipts": 7056,
+    "error_count": 0,
+    "errors_sample": [],
+    "passed": true
+  }
+}

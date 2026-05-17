@@ -1,0 +1,14 @@
+id: drug_chemical_action_ontology_v2_20260517
+name: Drug Chemical Action Ontology V2
+version: 0.2.0
+domain: drug_chemistry_pharmacology
+description: Official-source drug ontology covering products, active ingredients, chemical profiles, RxNorm normalization, mechanisms, targets/processes, indications/effects, and safety profiles.
+node_minimum: 2000
+node_maximum: 5000
+edge_maximum: 20000
+neo4j: cypher_generated_not_executed
+opencrab: promotion_package_dry_run_required
+sources:
+  - openFDA Drug Label API
+  - PubChem PUG REST
+  - RxNorm/RxNav API

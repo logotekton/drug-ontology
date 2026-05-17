@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-05-17T13:21:25.892885+00:00",
+  "source_package": "C:\\Logotekton\\Localdata\\12.drug_chemical_action_ontology_v2_20260517\\opencrab\\promotion_package.json",
+  "compatible_package": "C:\\Logotekton\\Localdata\\12.drug_chemical_action_ontology_v2_20260517\\opencrab\\promotion_package_opencrab_compatible.json",
+  "allowed_relations": [
+    "depends_on",
+    "influences",
+    "part_of",
+    "related_to",
+    "subclass_of"
+  ],
+  "relation_map": {
+    "SOURCED_FROM": "related_to",
+    "MANUFACTURED_BY": "related_to",
+    "HAS_DOSAGE_FORM": "part_of",
+    "HAS_ACTIVE_INGREDIENT": "part_of",
+    "HAS_CHEMICAL_PROFILE": "related_to",
+    "SUPPORTED_BY_EVIDENCE": "related_to",
+    "NORMALIZED_TO_RXCUI": "related_to",
+    "HAS_PHARMACOLOGIC_CLASS": "related_to",
+    "ACTS_THROUGH": "depends_on",
+    "INDICATED_FOR": "influences",
+    "HAS_THERAPEUTIC_EFFECT": "influences",
+    "AFFECTS_CONDITION": "influences",
+    "TARGETS_OR_MODULATES": "influences",
+    "MAY_CAUSE": "influences",
+    "HAS_CONTRAINDICATION": "related_to",
+    "HAS_WARNING": "related_to",
+    "HAS_INTERACTION": "related_to"
+  },
+  "mapped_relation_counts": {
+    "related_to": 4297,
+    "part_of": 621,
+    "depends_on": 169,
+    "influences": 1969
+  },
+  "edge_count": 7056
+}

@@ -1,0 +1,8 @@
+{
+  "ingested_to_opencrab": true,
+  "nodes_ingested": 3277,
+  "edges_ingested": 7056,
+  "error_count": 0,
+  "compatible_package": "C:\\Logotekton\\Localdata\\12.drug_chemical_action_ontology_v2_20260517\\opencrab\\promotion_package_opencrab_compatible.json",
+  "note": "Original rich relations were mapped to OpenCrab allowed concept relations; original_relation is preserved on edge properties."
+}

@@ -1,0 +1,16 @@
+[
+  "ActiveIngredient",
+  "ChemicalProfile",
+  "DosageForm",
+  "DrugProduct",
+  "EvidenceChunk",
+  "IndicationAndEffect",
+  "Manufacturer",
+  "MechanismOfAction",
+  "OntologyClass",
+  "PharmacologicClass",
+  "RxNormConcept",
+  "SafetyProfile",
+  "Source",
+  "TargetOrProcess"
+]
